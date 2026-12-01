@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrea Garrido C. — Portfolio</title>
+<meta name="description" content="Portafolio de Andrea Garrido Cabrera, Diseñadora Gráfica (Ead PUCV). Ilustración, collage y gráfica aplicada a producto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Jost:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6F1EA;
+    --ink:#1C1A17;
+    --muted:#6E675E;
+    --rule:#D9D0C3;
+    --measure:62ch;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-weight:300;
+    font-size:17px;
+    line-height:1.65;
+  }
+  .wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+  header{padding:64px 0 0}
+  .name{
+    font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+    font-size:15px;margin:0;
+  }
+  .role{color:var(--muted);font-size:15px;margin:6px 0 0}
+  .display{
+    font-family:"Playfair Display",Georgia,serif;
+    font-style:italic;font-weight:500;
+    font-size:clamp(56px,13vw,150px);
+    line-height:.9;margin:28px 0 0;letter-spacing:-.01em;
+  }
+  .intro{max-width:var(--measure);margin:36px 0 0;color:#39342E}
+  .intro p{margin:0 0 14px}
+
+  .rule{border:0;border-top:1px solid var(--rule);margin:56px 0 0}
+
+  .gridhead{
+    display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline;
+    margin:48px 0 22px;
+  }
+  .gridhead h2{
+    font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;
+    font-size:30px;margin:0;
+  }
+  .gridhead span{color:var(--muted);font-size:14px;letter-spacing:.06em}
+
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+  figure{margin:0}
+  figure img{
+    display:block;width:100%;height:auto;border-radius:3px;
+    background:#EDE7DD;
+  }
+  figcaption{margin-top:9px;font-size:13.5px;color:var(--muted);letter-spacing:.02em}
+  .wide{grid-column:1 / -1}
+
+  .cta{
+    display:flex;flex-wrap:wrap;gap:14px;align-items:center;
+    margin:52px 0 0;
+  }
+  .btn{
+    display:inline-block;text-decoration:none;
+    border:1px solid var(--ink);color:var(--ink);
+    padding:13px 26px;border-radius:999px;
+    font-size:14px;letter-spacing:.1em;text-transform:uppercase;font-weight:400;
+    transition:background .18s ease,color .18s ease;
+  }
+  .btn:hover{background:var(--ink);color:var(--paper)}
+  .btn.ghost{border-color:var(--rule);color:var(--muted)}
+  .btn.ghost:hover{background:transparent;border-color:var(--ink);color:var(--ink)}
+
+  footer{margin:72px 0 0;padding:28px 0 72px;border-top:1px solid var(--rule)}
+  .contact{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px}
+  .contact a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+  .contact a:hover{border-color:var(--ink)}
+  .colofon{margin-top:18px;font-size:13px;color:var(--muted)}
+
+  @media (max-width:720px){
+    body{font-size:16px}
+    header{padding-top:44px}
+    .grid{grid-template-columns:1fr;gap:22px}
+    .gridhead{margin:36px 0 18px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="name">Andrea Garrido C.</p>
+    <p class="role">Diseñadora Gráfica, Ead&nbsp;PUCV · Viña del Mar, Chile</p>
+    <h1 class="display">portfolio</h1>
+
+    <div class="intro">
+      <p>Más de quince años en diseño publicitario y comercial, hoy orientados a lo que
+      de verdad me mueve: la ilustración, el color y el diseño aplicado a los objetos
+      cotidianos.</p>
+      <p>Valoro la observación, el oficio análogo y la sensibilidad gráfica que exige
+      crear piezas capaces de habitar y dar calidez a los espacios.</p>
+    </div>
+  </header>
+
+  <hr class="rule">
+
+  <div class="gridhead">
+    <h2>Ilustración y collage</h2>
+    <span>Ejercicios personales y de estudio — procreate, lápices polychromos, grafito, papel</span>
+  </div>
+
+  <div class="grid">
+    <figure><img src="img/p-05.jpg" alt="Ilustración de frutillas sobre fondo celeste y un colador amarillo con frutillas cayendo" loading="lazy"><figcaption>Frutillas — ilustración digital</figcaption></figure>
+    <figure><img src="img/p-04.jpg" alt="Ilustración de un bowl con naranjas junto a un tablero de proceso con referencias de forma y color" loading="lazy"><figcaption>Cítricos — pieza y tablero de proceso</figcaption></figure>
+    <figure class="wide"><img src="img/p-06.jpg" alt="Ilustración de plátanos y hojas de platanera sobre fondo oscuro" loading="lazy"><figcaption>Plátanos — ilustración digital</figcaption></figure>
+    <figure><img src="img/p-07.jpg" alt="Ilustraciones de un tigre con gorro de cumpleaños junto a una torta y un oso polar con bufanda comiendo un helado" loading="lazy"><figcaption>Animales — serie infantil</figcaption></figure>
+    <figure><img src="img/p-13.jpg" alt="Dibujo a lápiz de color de un gato dormido sobre mantas y collage de la Virgen de Guadalupe entre flores recortadas" loading="lazy"><figcaption>Gato y Virgen — lápiz de color y collage</figcaption></figure>
+    <figure><img src="img/p-10.jpg" alt="Bocetos a lápiz de gallinas junto a un collage de papel recortado de un ave" loading="lazy"><figcaption>Aves — del boceto al papel recortado</figcaption></figure>
+    <figure><img src="img/p-11.jpg" alt="Tres collages de papel: casas aisladas en paisajes de montaña, pasto y campo dorado" loading="lazy"><figcaption>Casas — collage análogo</figcaption></figure>
+  </div>
+
+  <div class="gridhead">
+    <h2>Gráfica aplicada a producto</h2>
+    <span>Agencia Promoplan</span>
+  </div>
+
+  <div class="grid">
+    <figure><img src="img/p-14.jpg" alt="Botella UPA con ilustración de ballenas sobre un fondo de olas azules" loading="lazy"><figcaption>Botellas UPA (marca UPA de Shell), colección verano 2025 — esta propuesta fue impresa y vendida en tiendas</figcaption></figure>
+    <figure><img src="img/p-16.jpg" alt="Tote bags de lona con ilustraciones de mujeres y el logo de women-talk.com" loading="lazy"><figcaption>Tote bags Women-Talk, colección verano 2017</figcaption></figure>
+    <figure class="wide"><img src="img/p-15.jpg" alt="Serie de botellas UPA con ilustraciones de fauna y flora en distintos colores" loading="lazy"><figcaption>Botellas UPA — otras propuestas de la colección</figcaption></figure>
+  </div>
+
+  <div class="cta">
+    <a class="btn" href="portafolio-andrea-garrido.pdf">Ver portafolio completo (PDF)</a>
+    <a class="btn ghost" href="https://www.behance.net/agarridoc">Trabajo comercial en Behance</a>
+  </div>
+
+  <footer>
+    <div class="contact">
+      <a href="mailto:andrea.garrido.c@gmail.com">andrea.garrido.c@gmail.com</a>
+      <a href="https://www.behance.net/agarridoc">behance.net/agarridoc</a>
+      <a href="https://www.linkedin.com/in/andrea-garrido-63992b19/">LinkedIn</a>
+    </div>
+    <p class="colofon">Ninguna de las ilustraciones y collages de este sitio ha sido intervenida con IA.</p>
+  </footer>
+
+</div>
+</body>
+</html>
